@@ -652,7 +652,10 @@ footer {
 .stat-value.counting { transition: none; }
 
 @media (max-width: 900px) {
-  .scroll-sticky { padding: 0 24px; }
+  .scroll-sticky {
+    padding: 88px 24px 32px;
+    align-items: flex-start;
+  }
   .scene-layout { grid-template-columns: 1fr; gap: 40px; }
   .scene-layout.reverse { direction: ltr; }
 }
